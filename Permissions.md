@@ -6,6 +6,7 @@
 
 ## Admin
 * ambershop.admin.remove
-* ambershop.admin.create.unlimited
+* ambershop.admin.unlimited
 * ambershop.admin.setprice
 * ambershop.admin.setowner
+* ambershop.admin.reload
