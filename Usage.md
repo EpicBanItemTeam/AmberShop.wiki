@@ -17,4 +17,4 @@ If you are the owner
 1. Left click the shop
 
 or..
-1. Use commands `as p` / `as o` / `as u`
+1. Use commands `as p` / `as o` / `as u` / `as r`
