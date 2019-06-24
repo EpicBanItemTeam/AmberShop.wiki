@@ -1,0 +1,20 @@
+## Create a shop
+
+1. Place a chest
+2. Hold an item in main hand.
+3. Left click the chest in survival mode.
+4. Enter the price.
+
+or..
+
+1. Place a chest
+2. Place an item in chest.
+3. Use command `/as create <price>`
+
+## Manage a shop
+
+If you are the owner
+1. Left click the shop
+
+or..
+1. Use commands `as p` / `as o` / `as u`
