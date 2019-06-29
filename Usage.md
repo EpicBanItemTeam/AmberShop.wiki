@@ -18,3 +18,7 @@ If you are the owner
 
 or..
 1. Use commands `as p` / `as o` / `as u` / `as r`
+
+## Selling items
+
+1. Set a negative price to sell items.
