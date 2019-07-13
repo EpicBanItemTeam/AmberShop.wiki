@@ -22,3 +22,8 @@ or..
 ## Selling items
 
 1. Set a negative price to sell items.
+
+## Limit creating shops
+
+* Edit config `shopSettings.maxShops`
+* Use command `/lp user|group xxx meta set ambershop.max-shop <amount>`
