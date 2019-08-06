@@ -27,3 +27,8 @@ or..
 
 * Edit config `shopSettings.maxShops`
 * Use command `/lp user|group xxx meta set ambershop.max-shop <amount>`
+
+## Add blacklist
+
+* Install EpicBanItem (0.3.2+)
+* Create a rule and use `as_create` and `as_trade` trigger
